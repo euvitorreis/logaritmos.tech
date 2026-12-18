@@ -1,6 +1,6 @@
 window.LOGARITMOS = Object.freeze({
-  email: 'contato@logaritmos.tech',
-  newsletterEmail: 'newsletter@logaritmos.tech',
+  email: 'contato@logaritmos.com.br',
+  newsletterEmail: 'newsletter@logaritmos.com.br',
   // URLs públicas dos dois formulários fornecidos pelo responsável.
   contactEndpoint: 'https://formspree.io/f/mrppjygn',
   newsletterEndpoint: 'https://formspree.io/f/mnppwgnq',
